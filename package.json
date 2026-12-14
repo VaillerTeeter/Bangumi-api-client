@@ -30,7 +30,7 @@
     "prepare": "yarn build"
   },
   "devDependencies": {
-    "@commitlint/types": "^21.2.3",
+    "@commitlint/types": "^21.3.0",
     "@hey-api/openapi-ts": "^0.99.0",
     "@types/node": "^26.6.6",
     "typescript": "^6.0.3",
