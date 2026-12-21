@@ -33,7 +33,7 @@
     "@commitlint/types": "^21.3.0",
     "@hey-api/openapi-ts": "^0.99.0",
     "@types/node": "^26.6.12",
-    "typescript": "^6.0.3",
+    "typescript": "^7.1.2",
     "vite": "^8.3.8",
     "vitest": "^5.0.3"
   }
